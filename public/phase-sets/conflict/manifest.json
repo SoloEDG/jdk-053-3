@@ -1,0 +1,121 @@
+{
+  "spec": {
+    "id": "conflict",
+    "title": "附例 · 保留帧冲突",
+    "subtitle": "4 张水平错相训练帧 + 1 张保留帧；保留帧在 (97,75) 附近多出一块高亮区域",
+    "description": "重建只使用训练帧；保留帧前向投影对不上时，系统判定冲突，导出结论回退到原采样基准并显示冲突区域。",
+    "H": 128,
+    "W": 128,
+    "S": 4,
+    "pad": 3,
+    "sigma": 0.42,
+    "noise": 0.01,
+    "ssaa": 4,
+    "layout": "directional",
+    "roi": {
+      "y": 0,
+      "x": 0,
+      "h": 128,
+      "w": 128
+    },
+    "reg": 0.002,
+    "cgIter": 120,
+    "frames": [
+      {
+        "index": 0,
+        "file": "frame_00.png",
+        "name": "C0 零相位基准（原采样）",
+        "role": "train",
+        "nominal": {
+          "y": 0,
+          "x": 0
+        },
+        "seed": 3301
+      },
+      {
+        "index": 1,
+        "file": "frame_01.png",
+        "name": "C1 水平错相 +0.25",
+        "role": "train",
+        "nominal": {
+          "y": 0,
+          "x": 0.25
+        },
+        "seed": 3302
+      },
+      {
+        "index": 2,
+        "file": "frame_02.png",
+        "name": "C2 水平错相 +0.50",
+        "role": "train",
+        "nominal": {
+          "y": 0,
+          "x": 0.5
+        },
+        "seed": 3303
+      },
+      {
+        "index": 3,
+        "file": "frame_03.png",
+        "name": "C3 水平错相 +0.75",
+        "role": "train",
+        "nominal": {
+          "y": 0,
+          "x": 0.75
+        },
+        "seed": 3304
+      },
+      {
+        "index": 4,
+        "file": "frame_04_holdout.png",
+        "name": "C4 保留照片（局部异常）",
+        "role": "holdout",
+        "nominal": {
+          "y": 0,
+          "x": 0
+        },
+        "seed": 3305
+      }
+    ],
+    "plannedPhases": [
+      {
+        "y": 0,
+        "x": 0,
+        "label": "C0 (0,0)"
+      },
+      {
+        "y": 0,
+        "x": 0.25,
+        "label": "C1"
+      },
+      {
+        "y": 0,
+        "x": 0.5,
+        "label": "C2"
+      },
+      {
+        "y": 0,
+        "x": 0.75,
+        "label": "C3"
+      },
+      {
+        "y": 0,
+        "x": 0,
+        "label": "C4 保留（异常）",
+        "role": "holdout"
+      }
+    ],
+    "conflictRect": {
+      "y": 60,
+      "x": 88,
+      "h": 12,
+      "w": 12
+    },
+    "critical": {
+      "xPair": 0,
+      "yPair": 0
+    }
+  },
+  "generatedAt": "2026-12-04T05:47:52.027Z",
+  "frameCount": 5
+}

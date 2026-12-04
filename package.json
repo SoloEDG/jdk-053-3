@@ -3,7 +3,12 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "scripts": { "dev": "vite", "typecheck": "tsc --noEmit", "build": "vite build" },
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "vite build",
+    "phase:build": "esbuild scripts/phase-build.ts --bundle --platform=node --format=esm --outfile=dist-phase/phase-build.mjs && node dist-phase/phase-build.mjs"
+  },
   "dependencies": { "react": "^19.2.0", "react-dom": "^19.2.0", "lucide-react": "^0.577.0" },
   "devDependencies": { "@types/react": "^19.2.0", "@types/react-dom": "^19.2.0", "typescript": "~5.9.3", "vite": "^7.2.0" }
 }

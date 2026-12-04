@@ -1,0 +1,23 @@
+{
+  "cases": [
+    {
+      "id": "h_only",
+      "title": "组一 · 仅水平错相",
+      "manifest": "phase-sets/h_only/manifest.json",
+      "report": "phase-sets/h_only/output/report.json"
+    },
+    {
+      "id": "grid_missing_corner",
+      "title": "组二 · 二维齐拍 · 边角缺帧",
+      "manifest": "phase-sets/grid_missing_corner/manifest.json",
+      "report": "phase-sets/grid_missing_corner/output/report.json"
+    },
+    {
+      "id": "conflict",
+      "title": "附例 · 保留帧冲突",
+      "manifest": "phase-sets/conflict/manifest.json",
+      "report": "phase-sets/conflict/output/report.json"
+    }
+  ],
+  "verification": "phase-sets/VERIFICATION.md"
+}

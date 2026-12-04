@@ -1,0 +1,723 @@
+{
+  "caseId": "conflict",
+  "caseTitle": "附例 · 保留帧冲突",
+  "scale": 4,
+  "lrSize": {
+    "h": 128,
+    "w": 128
+  },
+  "hrSize": {
+    "h": 512,
+    "w": 512
+  },
+  "trainIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "holdoutIndex": 4,
+  "usedEstimatedShifts": true,
+  "reg": 0.002,
+  "cgIterationsUsed": 94,
+  "cgResidual": 9.785399844074525e-7,
+  "qc": {
+    "roi": {
+      "y": 0,
+      "x": 0,
+      "h": 128,
+      "w": 128
+    },
+    "windowSize": {
+      "h": 128,
+      "w": 128
+    },
+    "referenceIndex": 0,
+    "frames": [
+      {
+        "frameIndex": 0,
+        "shift": {
+          "y": 0,
+          "x": 0
+        },
+        "confidence": 1,
+        "peakRatio": 1,
+        "blurSigma": 0.34520525295346643,
+        "overlap": {
+          "y": 0,
+          "x": 0,
+          "h": 128,
+          "w": 128
+        },
+        "overlapFraction": 1
+      },
+      {
+        "frameIndex": 1,
+        "shift": {
+          "y": -0.0009305302157377304,
+          "x": 0.1907442079169831
+        },
+        "confidence": 0.9929969901449632,
+        "peakRatio": 68.98392620489481,
+        "blurSigma": 0.2911471563774352,
+        "overlap": {
+          "y": 0,
+          "x": 0.1907442079169831,
+          "h": 127.99906946978426,
+          "w": 127.80925579208302
+        },
+        "overlapFraction": 0.9985025519416664
+      },
+      {
+        "frameIndex": 2,
+        "shift": {
+          "y": 0.0011140091029025483,
+          "x": 0.4951691667901546
+        },
+        "confidence": 0.9911478568350792,
+        "peakRatio": 55.20071183969823,
+        "blurSigma": 0.3186952567370068,
+        "overlap": {
+          "y": 0.0011140091029025483,
+          "x": 0.4951691667901546,
+          "h": 127.9988859908971,
+          "w": 127.50483083320985
+        },
+        "overlapFraction": 0.996122821356729
+      },
+      {
+        "frameIndex": 3,
+        "shift": {
+          "y": 0.006571974900075648,
+          "x": 0.8098763052600243
+        },
+        "confidence": 0.9929542026991063,
+        "peakRatio": 68.19245576506948,
+        "blurSigma": 0.2911471563774352,
+        "overlap": {
+          "y": 0.006571974900075648,
+          "x": 0.8098763052600243,
+          "h": 127.99342802509993,
+          "w": 127.19012369473998
+        },
+        "overlapFraction": 0.9936218226700597
+      },
+      {
+        "frameIndex": 4,
+        "shift": {
+          "y": -0.0014863861791190767,
+          "x": -0.0014989384601187383
+        },
+        "confidence": 0.9913354419267446,
+        "peakRatio": 60.76593221453145,
+        "blurSigma": 0.3186952567370068,
+        "overlap": {
+          "y": 0,
+          "x": 0,
+          "h": 127.99851361382088,
+          "w": 127.99850106153988
+        },
+        "overlapFraction": 0.9999766772872424
+      }
+    ],
+    "commonOverlap": {
+      "y": 0.006571974900075648,
+      "x": 0.8098763052600243,
+      "h": 127.9919416389208,
+      "w": 127.18862475627986
+    },
+    "commonOverlapFraction": 0.993598574032005,
+    "blurSigmaMedian": 0.3129780158364701
+  },
+  "validation": {
+    "holdoutIndex": 4,
+    "holdoutFile": "frame_04_holdout.png",
+    "nrmse": 0.08518232001388715,
+    "psnrDb": 21.811688859436693,
+    "correlation": 0.8359715871438015,
+    "residualSigma": 0.007202396540343761,
+    "threshold": 0.036011982701718806,
+    "passed": false,
+    "conflictTiles": [
+      {
+        "y": 48,
+        "x": 80,
+        "h": 16,
+        "w": 16,
+        "rms": 0.30266056745480957,
+        "meanAbs": 0.11745127073663753
+      },
+      {
+        "y": 48,
+        "x": 96,
+        "h": 16,
+        "w": 16,
+        "rms": 0.21100117647876337,
+        "meanAbs": 0.06172800403146539
+      },
+      {
+        "y": 64,
+        "x": 80,
+        "h": 16,
+        "w": 16,
+        "rms": 0.4355771439980674,
+        "meanAbs": 0.22936850019323174
+      },
+      {
+        "y": 64,
+        "x": 96,
+        "h": 16,
+        "w": 16,
+        "rms": 0.3025192409568606,
+        "meanAbs": 0.11740542438928969
+      }
+    ],
+    "conflictRegions": [
+      {
+        "y": 48,
+        "x": 80,
+        "h": 32,
+        "w": 32
+      }
+    ]
+  },
+  "curves": [
+    {
+      "orientation": "x",
+      "label": "水平剖面 · 分离竖细线",
+      "points": [
+        {
+          "pitch": 2.4,
+          "frequency": 0.4166666666666667,
+          "baselineMod": 0.37513852135328474,
+          "srMod": 0.8331332798330396,
+          "truthMod": 1.0690871885898372
+        },
+        {
+          "pitch": 2,
+          "frequency": 0.5,
+          "baselineMod": 0.3550832270797331,
+          "srMod": 0.6630422858328647,
+          "truthMod": 1.1215604535504182
+        },
+        {
+          "pitch": 1.6,
+          "frequency": 0.625,
+          "baselineMod": 0.10347517011667137,
+          "srMod": 0.4427931857688158,
+          "truthMod": 1.0478483538870809
+        },
+        {
+          "pitch": 1.3,
+          "frequency": 0.7692307692307692,
+          "baselineMod": 0.03449900678029763,
+          "srMod": 0.2072773254702229,
+          "truthMod": 1.0247754255623196
+        },
+        {
+          "pitch": 1.05,
+          "frequency": 0.9523809523809523,
+          "baselineMod": 0.10788316485976451,
+          "srMod": 0.0641249904422184,
+          "truthMod": 1.076269675697702
+        }
+      ]
+    },
+    {
+      "orientation": "y",
+      "label": "竖直剖面 · 分离横细线",
+      "points": [
+        {
+          "pitch": 2.4,
+          "frequency": 0.4166666666666667,
+          "baselineMod": 0.3748588193493598,
+          "srMod": 0.7293747552556968,
+          "truthMod": 1.0690871885898372
+        },
+        {
+          "pitch": 2,
+          "frequency": 0.5,
+          "baselineMod": 0.35421819365516355,
+          "srMod": 0.715665729011639,
+          "truthMod": 1.1215604535504182
+        },
+        {
+          "pitch": 1.6,
+          "frequency": 0.625,
+          "baselineMod": 0.10324232944972814,
+          "srMod": 0.18329774840374763,
+          "truthMod": 1.0478483538870809
+        },
+        {
+          "pitch": 1.3,
+          "frequency": 0.7692307692307692,
+          "baselineMod": 0.03340318941870856,
+          "srMod": 0.047638602637814956,
+          "truthMod": 1.0247754255623196
+        },
+        {
+          "pitch": 1.05,
+          "frequency": 0.9523809523809523,
+          "baselineMod": 0.10828454982321237,
+          "srMod": 0.10015917555754814,
+          "truthMod": 1.076269675697702
+        }
+      ]
+    }
+  ],
+  "pairs": [
+    {
+      "id": "x-pair-0",
+      "orientation": "x",
+      "center": 42,
+      "separation": 1.4,
+      "baseline": {
+        "peaks": [
+          41.375,
+          42.625
+        ],
+        "peakValues": [
+          0.16011793911457062,
+          0.1584373116493225
+        ],
+        "valley": 0.16841992735862732,
+        "valleyRatio": 1.0573985326235094,
+        "separated": false,
+        "measuredSeparation": null,
+        "contrast": -0.057398532623509316
+      },
+      "sr": {
+        "peaks": [
+          41.375,
+          42.625
+        ],
+        "peakValues": [
+          0.17634131014347076,
+          0.17644073069095612
+        ],
+        "valley": 0.1600445806980133,
+        "valleyRatio": 0.9073283907506385,
+        "separated": false,
+        "measuredSeparation": 1.25,
+        "contrast": 0.09267160924936141
+      },
+      "truth": {
+        "peaks": [
+          41.375,
+          42.625
+        ],
+        "peakValues": [
+          0.29293105006217957,
+          0.29299473762512207
+        ],
+        "valley": 0.07060839980840683,
+        "valleyRatio": 0.2410148223279406,
+        "separated": true,
+        "measuredSeparation": 1.25,
+        "contrast": 0.7589851776720594
+      }
+    },
+    {
+      "id": "x-pair-1",
+      "orientation": "x",
+      "center": 56,
+      "separation": 1.15,
+      "baseline": {
+        "peaks": [
+          55.625,
+          56.375
+        ],
+        "peakValues": [
+          0.17214852571487427,
+          0.1725025624036789
+        ],
+        "valley": 0.17214852571487427,
+        "valleyRatio": 0.9989727678193697,
+        "separated": false,
+        "measuredSeparation": null,
+        "contrast": 0.0010272321806302984
+      },
+      "sr": {
+        "peaks": [
+          55.375,
+          56.625
+        ],
+        "peakValues": [
+          0.17984212934970856,
+          0.17955563962459564
+        ],
+        "valley": 0.1569848209619522,
+        "valleyRatio": 0.8735993070295109,
+        "separated": true,
+        "measuredSeparation": 1.25,
+        "contrast": 0.12640069297048906
+      },
+      "truth": {
+        "peaks": [
+          55.375,
+          56.625
+        ],
+        "peakValues": [
+          0.29366713762283325,
+          0.29373523592948914
+        ],
+        "valley": 0.0715927705168724,
+        "valleyRatio": 0.2437605761921401,
+        "separated": true,
+        "measuredSeparation": 1.25,
+        "contrast": 0.7562394238078599
+      }
+    },
+    {
+      "id": "x-pair-2",
+      "orientation": "x",
+      "center": 70,
+      "separation": 0.95,
+      "baseline": {
+        "peaks": [
+          69.625,
+          70.375
+        ],
+        "peakValues": [
+          0.23574598133563995,
+          0.23464135825634003
+        ],
+        "valley": 0.23464135825634003,
+        "valleyRatio": 0.9976516734479757,
+        "separated": false,
+        "measuredSeparation": null,
+        "contrast": 0.002348326552024319
+      },
+      "sr": {
+        "peaks": [
+          69.625,
+          70.375
+        ],
+        "peakValues": [
+          0.25766703486442566,
+          0.2580142319202423
+        ],
+        "valley": 0.25766703486442566,
+        "valleyRatio": 0.9993267216046426,
+        "separated": false,
+        "measuredSeparation": null,
+        "contrast": 0.0006732783953573958
+      },
+      "truth": {
+        "peaks": [
+          69.625,
+          70.375
+        ],
+        "peakValues": [
+          0.3498864769935608,
+          0.3499191701412201
+        ],
+        "valley": 0.1835077404975891,
+        "valleyRatio": 0.5244534428921119,
+        "separated": true,
+        "measuredSeparation": 0.75,
+        "contrast": 0.47554655710788807
+      }
+    },
+    {
+      "id": "x-pair-3",
+      "orientation": "x",
+      "center": 84,
+      "separation": 0.8,
+      "baseline": {
+        "peaks": [
+          83.625,
+          84.375
+        ],
+        "peakValues": [
+          0.24139364063739777,
+          0.2396256923675537
+        ],
+        "valley": 0.24958941340446472,
+        "valleyRatio": 1.0377521079881233,
+        "separated": false,
+        "measuredSeparation": null,
+        "contrast": -0.03775210798812329
+      },
+      "sr": {
+        "peaks": [
+          83.625,
+          84.375
+        ],
+        "peakValues": [
+          0.2769505977630615,
+          0.27910178899765015
+        ],
+        "valley": 0.32104477286338806,
+        "valleyRatio": 1.1547285130224414,
+        "separated": false,
+        "measuredSeparation": null,
+        "contrast": -0.1547285130224415
+      },
+      "truth": {
+        "peaks": [
+          83.625,
+          84.375
+        ],
+        "peakValues": [
+          0.40596580505371094,
+          0.405997097492218
+        ],
+        "valley": 0.23977245390415192,
+        "valleyRatio": 0.5905995289990212,
+        "separated": true,
+        "measuredSeparation": 0.75,
+        "contrast": 0.40940047100097876
+      }
+    },
+    {
+      "id": "y-pair-0",
+      "orientation": "y",
+      "center": 42,
+      "separation": 1.4,
+      "baseline": {
+        "peaks": [
+          41.375,
+          42.625
+        ],
+        "peakValues": [
+          0.15883085131645203,
+          0.16163256764411926
+        ],
+        "valley": 0.1692584604024887,
+        "valleyRatio": 1.0563356089221134,
+        "separated": false,
+        "measuredSeparation": null,
+        "contrast": -0.05633560892211341
+      },
+      "sr": {
+        "peaks": [
+          41.375,
+          42.625
+        ],
+        "peakValues": [
+          0.1648784577846527,
+          0.16631172597408295
+        ],
+        "valley": 0.1814444661140442,
+        "valleyRatio": 1.095711618350514,
+        "separated": false,
+        "measuredSeparation": null,
+        "contrast": -0.09571161835051405
+      },
+      "truth": {
+        "peaks": [
+          41.375,
+          42.625
+        ],
+        "peakValues": [
+          0.29293105006217957,
+          0.29299473762512207
+        ],
+        "valley": 0.07060839980840683,
+        "valleyRatio": 0.2410148223279406,
+        "separated": true,
+        "measuredSeparation": 1.25,
+        "contrast": 0.7589851776720594
+      }
+    },
+    {
+      "id": "y-pair-1",
+      "orientation": "y",
+      "center": 56,
+      "separation": 1.15,
+      "baseline": {
+        "peaks": [
+          55.625,
+          56.375
+        ],
+        "peakValues": [
+          0.170315682888031,
+          0.1722613275051117
+        ],
+        "valley": 0.170315682888031,
+        "valleyRatio": 0.9943205627988643,
+        "separated": false,
+        "measuredSeparation": null,
+        "contrast": 0.005679437201135766
+      },
+      "sr": {
+        "peaks": [
+          55.625,
+          56.375
+        ],
+        "peakValues": [
+          0.1824677586555481,
+          0.18522930145263672
+        ],
+        "valley": 0.1824677586555481,
+        "valleyRatio": 0.9924896250291582,
+        "separated": false,
+        "measuredSeparation": null,
+        "contrast": 0.007510374970841797
+      },
+      "truth": {
+        "peaks": [
+          55.375,
+          56.625
+        ],
+        "peakValues": [
+          0.29366713762283325,
+          0.29373523592948914
+        ],
+        "valley": 0.0715927705168724,
+        "valleyRatio": 0.2437605761921401,
+        "separated": true,
+        "measuredSeparation": 1.25,
+        "contrast": 0.7562394238078599
+      }
+    },
+    {
+      "id": "y-pair-2",
+      "orientation": "y",
+      "center": 70,
+      "separation": 0.95,
+      "baseline": {
+        "peaks": [
+          69.625,
+          70.375
+        ],
+        "peakValues": [
+          0.23585128784179688,
+          0.23767374455928802
+        ],
+        "valley": 0.23585128784179688,
+        "valleyRatio": 0.9961512980459553,
+        "separated": false,
+        "measuredSeparation": null,
+        "contrast": 0.0038487019540447307
+      },
+      "sr": {
+        "peaks": [
+          69.625,
+          70.375
+        ],
+        "peakValues": [
+          0.25759127736091614,
+          0.2582385241985321
+        ],
+        "valley": 0.25759127736091614,
+        "valleyRatio": 0.998745231788355,
+        "separated": false,
+        "measuredSeparation": null,
+        "contrast": 0.001254768211645044
+      },
+      "truth": {
+        "peaks": [
+          69.625,
+          70.375
+        ],
+        "peakValues": [
+          0.3498864769935608,
+          0.3499191701412201
+        ],
+        "valley": 0.1835077404975891,
+        "valleyRatio": 0.5244534428921119,
+        "separated": true,
+        "measuredSeparation": 0.75,
+        "contrast": 0.47554655710788807
+      }
+    },
+    {
+      "id": "y-pair-3",
+      "orientation": "y",
+      "center": 84,
+      "separation": 0.8,
+      "baseline": {
+        "peaks": [
+          83.625,
+          84.375
+        ],
+        "peakValues": [
+          0.24320676922798157,
+          0.2426965832710266
+        ],
+        "valley": 0.2525162398815155,
+        "valleyRatio": 1.039368173044375,
+        "separated": false,
+        "measuredSeparation": null,
+        "contrast": -0.03936817304437486
+      },
+      "sr": {
+        "peaks": [
+          83.625,
+          84.375
+        ],
+        "peakValues": [
+          0.26802071928977966,
+          0.2682866156101227
+        ],
+        "valley": 0.28746020793914795,
+        "valleyRatio": 1.071998047510576,
+        "separated": false,
+        "measuredSeparation": null,
+        "contrast": -0.07199804751057598
+      },
+      "truth": {
+        "peaks": [
+          83.625,
+          84.375
+        ],
+        "peakValues": [
+          0.40596580505371094,
+          0.405997097492218
+        ],
+        "valley": 0.23977245390415192,
+        "valleyRatio": 0.5905995289990212,
+        "separated": true,
+        "measuredSeparation": 0.75,
+        "contrast": 0.40940047100097876
+      }
+    }
+  ],
+  "clusters": [],
+  "cornerStats": [
+    {
+      "id": "TL",
+      "center": {
+        "y": 6,
+        "x": 6
+      },
+      "trustMean": 0.9552829017759197
+    },
+    {
+      "id": "TR",
+      "center": {
+        "y": 6,
+        "x": 122
+      },
+      "trustMean": 0.9861263174874088
+    },
+    {
+      "id": "BL",
+      "center": {
+        "y": 122,
+        "x": 6
+      },
+      "trustMean": 0.9554138193101002
+    },
+    {
+      "id": "BR",
+      "center": {
+        "y": 122,
+        "x": 122
+      },
+      "trustMean": 0.9862671248718269
+    }
+  ],
+  "verifiableFraction": 0.9199981689453125,
+  "verifiablePixels": 241172,
+  "conclusion": "original_sampling_fallback",
+  "conflict": true,
+  "notes": [
+    "水平方向最细条组（pitch=1.05 LRpx）调制度：原采样 0.108 → 重建 0.064。",
+    "竖直方向最细条组（pitch=1.05 LRpx）调制度：原采样 0.108 → 重建 0.100。",
+    "保留帧核对未通过：NRMSE=0.0852，检出 4 个冲突块；导出结论回退为原采样基准。",
+    "可验证区域占 HR 画面 92.0%（覆盖阈值 + 保留帧一致性）。"
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "spec": {
+    "id": "h_only",
+    "title": "组一 · 仅水平错相",
+    "subtitle": "4 帧 · dx = 0 / +0.25 / +0.50 / +0.75 LR px，dy 恒为 0",
+    "description": "错相只沿水平方向分布：重建应能更好地分开竖直细线（水平剖面增益），但竖直方向没有新的采样多样性，不能凭空分开横细线。",
+    "H": 128,
+    "W": 128,
+    "S": 4,
+    "pad": 3,
+    "sigma": 0.42,
+    "noise": 0.01,
+    "ssaa": 4,
+    "layout": "directional",
+    "roi": {
+      "y": 0,
+      "x": 0,
+      "h": 128,
+      "w": 128
+    },
+    "reg": 0.002,
+    "cgIter": 120,
+    "frames": [
+      {
+        "index": 0,
+        "file": "frame_00.png",
+        "name": "A0 零相位基准 · 保留",
+        "role": "holdout",
+        "nominal": {
+          "y": 0,
+          "x": 0
+        },
+        "seed": 1101
+      },
+      {
+        "index": 1,
+        "file": "frame_01.png",
+        "name": "A1 水平错相 +0.25",
+        "role": "train",
+        "nominal": {
+          "y": 0,
+          "x": 0.25
+        },
+        "seed": 1102
+      },
+      {
+        "index": 2,
+        "file": "frame_02.png",
+        "name": "A2 水平错相 +0.50",
+        "role": "train",
+        "nominal": {
+          "y": 0,
+          "x": 0.5
+        },
+        "seed": 1103
+      },
+      {
+        "index": 3,
+        "file": "frame_03.png",
+        "name": "A3 水平错相 +0.75",
+        "role": "train",
+        "nominal": {
+          "y": 0,
+          "x": 0.75
+        },
+        "seed": 1104
+      }
+    ],
+    "plannedPhases": [
+      {
+        "y": 0,
+        "x": 0,
+        "label": "A0 (0,0)",
+        "role": "holdout"
+      },
+      {
+        "y": 0,
+        "x": 0.25,
+        "label": "A1 (0,+¼)"
+      },
+      {
+        "y": 0,
+        "x": 0.5,
+        "label": "A2 (0,+½)"
+      },
+      {
+        "y": 0,
+        "x": 0.75,
+        "label": "A3 (0,+¾)"
+      }
+    ],
+    "critical": {
+      "xPair": 0,
+      "yPair": 0
+    }
+  },
+  "generatedAt": "2026-12-04T05:47:40.266Z",
+  "frameCount": 4
+}

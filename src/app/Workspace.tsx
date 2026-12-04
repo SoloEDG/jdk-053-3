@@ -1,4 +1,4 @@
-import { Microscope } from 'lucide-react';
+import { Microscope, MoveHorizontal } from 'lucide-react';
 import { useReducer, useState } from 'react';
 import { CompositeCanvas, useComposite } from '../features/composite';
 import { ExportButton } from '../features/export';
@@ -9,7 +9,7 @@ import { origin } from '../shared/document';
 import { emptyStack, stackReducer } from './stackReducer';
 import { Viewport } from './Viewport';
 
-export function Workspace() {
+export function Workspace({ onOpenPhase }: { onOpenPhase?: () => void }) {
   const [stack, dispatch] = useReducer(stackReducer, emptyStack);
   const [mode, setMode] = useState<'composite' | 'inspection' | 'sources'>('composite');
   const [inspection, setInspection] = useState<InspectionMode>('overlay');
@@ -26,7 +26,14 @@ export function Workspace() {
       <div className="brand"><span className="brand-symbol"><Microscope size={23} strokeWidth={1.65} /></span>
         <div><h1>焦栈</h1><p>显微摄影焦点合成台</p></div>
       </div>
-      <ExportButton value={value} sourceName={reference?.name} />
+      <div className="masthead-actions">
+        {onOpenPhase && (
+          <button type="button" className="outlined" onClick={onOpenPhase} title="切换到亚像素错相超分工作台">
+            <MoveHorizontal size={15} /> 错相超分台
+          </button>
+        )}
+        <ExportButton value={value} sourceName={reference?.name} />
+      </div>
     </header>
     <main className="work-area">
       <SequencePanel stack={stack} dispatch={command => {
